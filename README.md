@@ -16,3 +16,4 @@ Open `index.html` in a browser.
 \nA second small feature note.
 Remote update for the fetch/pull lab
 \n Private Rebase exercise.
+Improved product accessibilty
