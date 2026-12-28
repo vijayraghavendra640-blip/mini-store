@@ -1,0 +1,10 @@
+# Local environment files
+.env
+
+# Logs and temporary output
+*.log
+tmp/
+
+# Operating-system noise
+.DS_Store
+Thumbs.db
