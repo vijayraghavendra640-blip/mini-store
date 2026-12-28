@@ -15,3 +15,4 @@ Open `index.html` in a browser.
 \nA first small feature note.
 \nA second small feature note.
 Remote update for the fetch/pull lab
+\nTracking Branch exercise.
