@@ -14,3 +14,4 @@ Open `index.html` in a browser.
 \n## Project status \nPromo workis developed on a separate branch.
 \nA first small feature note.
 \nA second small feature note.
+Remote update for the fetch/pull lab
