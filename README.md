@@ -12,3 +12,5 @@ Open `index.html` in a browser.
 - Uses plain HTML, CSS, and JavaScript.
  Updated project notes: first Git Lab.
 \n## Project status \nPromo workis developed on a separate branch.
+\nA first small feature note.
+\nA second small feature note.
