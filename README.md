@@ -10,3 +10,4 @@ Open `index.html` in a browser.
 
 - Displays three sample products.
 - Uses plain HTML, CSS, and JavaScript.
+ Updated project notes: first Git Lab.
